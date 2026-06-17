@@ -1,0 +1,23 @@
+@font-face {
+    font-family: "HarryP";
+    src: url("assets/HARRYP.TTF") format("truetype");
+  }
+  
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      background-color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    
+    canvas {
+      border: 2px solid #7b2d8b;
+      display: block;
+    }
